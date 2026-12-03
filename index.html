@@ -1,0 +1,306 @@
+
+cat > index.html <<'EOF'
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Josué Fernandes | Frontend Developer</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d1a;
+    color: #fff;
+    line-height: 1.7;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #0d1629;
+    border-bottom: 1px solid #263957;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #38bdf8;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 12px;
+    font-size: 13px;
+}
+
+.hero {
+    text-align: center;
+    padding: 75px 18px;
+    background: linear-gradient(145deg, #111c33, #080d1a);
+}
+
+
+.avatar {
+    width: 105px;
+    height: 105px;
+    margin: 0 auto 20px;
+    border: 3px solid #38bdf8;
+    border-radius: 50%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    box-shadow: 0 0 25px #0ea5e955;
+}
+
+
+.hero h1 {
+    font-size: 32px;
+    color: #38bdf8;
+}
+
+.hero h3 {
+    color: #cbd5e1;
+    font-weight: normal;
+    margin: 10px 0;
+}
+
+.hero p {
+    color: #94a3b8;
+    max-width: 500px;
+    margin: auto;
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin: 35px auto;
+}
+
+.card {
+    background: #121e35;
+    border: 1px solid #263957;
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 22px;
+    animation: aparecer 1s ease;
+}
+
+h2 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #cbd5e1;
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.skill {
+    background: #0b1528;
+    border: 1px solid #263957;
+    padding: 16px;
+    text-align: center;
+    border-radius: 12px;
+    color: #38bdf8;
+    font-weight: bold;
+}
+
+.project {
+    padding: 17px;
+    background: #0b1528;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    border-left: 3px solid #38bdf8;
+}
+
+.project h3 {
+    color: #38bdf8;
+    margin-bottom: 5px;
+}
+
+.project p {
+    font-size: 14px;
+}
+
+.status {
+    color: #22c55e;
+    font-size: 12px;
+}
+
+.whatsapp {
+    display: block;
+    background: #22c55e;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.whatsapp:hover {
+    background: #16a34a;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+    border-top: 1px solid #263957;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 480px) {
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    nav a {
+        margin-left: 6px;
+        font-size: 11px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">JF.DEV</div>
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#skills">Skills</a>
+        <a href="#projetos">Projetos</a>
+    </nav>
+</header>
+
+<section class="hero">
+<img class="avatar" src="foto.jpg" alt="Josué Fernandes">
+    <h1>Josué Fernandes</h1>
+
+    <h3>Frontend Developer em formação</h3>
+
+    <p>
+        Transformando ideias em experiências digitais.
+        Apaixonado por tecnologia e programação.
+    </p>
+</section>
+
+<main class="container">
+
+<section class="card" id="sobre">
+    <h2>Sobre mim</h2>
+    <p>
+        Olá! Sou Josué Fernandes.
+        Estou a desenvolver as minhas competências
+        na área da programação e desenvolvimento web.
+        O meu objetivo é criar páginas modernas,
+        rápidas e adaptadas a qualquer dispositivo.
+    </p>
+</section>
+
+<section class="card">
+    <h2>O meu objetivo</h2>
+    <p>
+        Tornar-me um Frontend Developer profissional,
+        dominando HTML, CSS e JavaScript,
+        criando experiências digitais modernas
+        e funcionais.
+    </p>
+</section>
+
+<section class="card" id="skills">
+    <h2>Tecnologias e competências</h2>
+
+    <div class="skills">
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Termux</div>
+        <div class="skill">Bash</div>
+        <div class="skill">ADB</div>
+    </div>
+</section>
+
+<section class="card" id="projetos">
+    <h2>Os meus projetos</h2>
+
+    <div class="project">
+        <h3>Meu Portfólio</h3>
+        <p>Criação deste site usando HTML e CSS.</p>
+        <span class="status">● Em desenvolvimento</span>
+    </div>
+
+    <div class="project">
+        <h3>Scripts Bash</h3>
+        <p>Experiências com scripts e comandos no Termux.</p>
+        <span class="status">● Em desenvolvimento</span>
+    </div>
+
+    <div class="project">
+        <h3>Projeto Android ADB</h3>
+        <p>Aprendizagem e testes com ferramentas Android.</p>
+        <span class="status">● Em desenvolvimento</span>
+    </div>
+</section>
+
+<section class="card" id="contacto">
+    <h2>Vamos conversar?</h2>
+    <p>
+        Estou disponível para conversar
+        sobre tecnologia, programação e projetos.
+    </p>
+
+    <a class="whatsapp"
+       href="https://wa.me/244940878995"
+       target="_blank"
+       rel="noopener">
+       WhatsApp | Falar comigo
+    </a>
+</section>
+
+</main>
+
+<footer>
+    © 2026 Josué Fernandes
+    <br>
+    Desenvolvido com HTML e CSS.
+</footer>
+
+</body>
+</html>
+EOF
